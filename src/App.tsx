@@ -68,36 +68,47 @@ const LinkedinIcon = ({
 
 // Resume data structures
 const SKILLS_DATA = [
+  // React Ecosystem (react)
   { name: "React.js", category: "react", level: 95 },
-  { name: "TypeScript", category: "react", level: 90 },
-  { name: "Redux", category: "react", level: 85 },
+  { name: "Next.js", category: "react", level: 90 },
+  { name: "Redux Toolkit", category: "react", level: 90 },
   { name: "Zustand", category: "react", level: 90 },
   { name: "TanStack Query", category: "react", level: 95 },
   { name: "React Router", category: "react", level: 90 },
   { name: "Custom Hooks", category: "react", level: 95 },
   { name: "Component Architecture", category: "react", level: 90 },
+  { name: "Context API", category: "react", level: 95 },
 
+  // Frontend Core (frontend)
+  { name: "TypeScript", category: "frontend", level: 95 },
   { name: "JavaScript (ES6+)", category: "frontend", level: 95 },
   { name: "HTML5 / CSS3", category: "frontend", level: 90 },
+  { name: "SCSS / SASS", category: "frontend", level: 85 },
+  { name: "Responsive Web Design", category: "frontend", level: 95 },
   { name: "Tailwind CSS", category: "frontend", level: 95 },
-  { name: "SCSS", category: "frontend", level: 80 },
   { name: "Bootstrap", category: "frontend", level: 85 },
-  { name: "Responsive Design", category: "frontend", level: 95 },
-  { name: "Performance Optimisation", category: "frontend", level: 90 },
+  { name: "Web Vitals Optimization", category: "frontend", level: 90 },
 
-  { name: "Node.js (Basic)", category: "backend", level: 75 },
-  { name: "Express.js", category: "backend", level: 70 },
-  { name: "REST API", category: "backend", level: 95 },
-  { name: "MongoDB", category: "backend", level: 70 },
+  // Backend & DB (backend)
+  { name: "Node.js", category: "backend", level: 80 },
+  { name: "Express.js", category: "backend", level: 80 },
+  { name: "RESTful Architecture", category: "backend", level: 95 },
+  { name: "MySQL", category: "backend", level: 80 },
+  { name: "MongoDB", category: "backend", level: 75 },
+  { name: "CRUD Operations", category: "backend", level: 90 },
 
+  // Tools & Other (tools)
   { name: "Git & GitHub", category: "tools", level: 90 },
+  { name: "GitHub Actions", category: "tools", level: 85 },
+  { name: "CI/CD Pipelines", category: "tools", level: 85 },
+  { name: "Vite", category: "tools", level: 90 },
+  { name: "Webpack", category: "tools", level: 80 },
   { name: "Postman", category: "tools", level: 85 },
   { name: "VS Code", category: "tools", level: 95 },
-  { name: "GitHub Actions", category: "tools", level: 80 },
-  { name: "Vite", category: "tools", level: 90 },
-  { name: "WebSockets", category: "tools", level: 75 },
-  { name: "WebRTC", category: "tools", level: 70 },
-  { name: "Unit Testing", category: "tools", level: 80 },
+  { name: "GitHub Copilot", category: "tools", level: 90 },
+  { name: "Claude AI", category: "tools", level: 90 },
+  { name: "Google AI Studio", category: "tools", level: 85 },
+  { name: "AWS Fundamentals", category: "tools", level: 75 },
 ];
 
 const EXPERIENCE_DATA = [
@@ -107,30 +118,70 @@ const EXPERIENCE_DATA = [
     location: "Chennai, India",
     period: "Dec 2023 - Present",
     highlights: [
-      "Developed most of all the core client-facing projects in React, taking full ownership of development and directly managing client requirements and communication.",
-      "Owned the full frontend lifecycle from initial requirements gathering and client alignment to UI/UX component design and production deployment.",
-      "Focused extensively on JavaScript (JSX) applications for highly interactive modules while utilizing TypeScript (TSX) for specialized multi-portal interfaces.",
-      "Implemented TanStack Query for server-state management and caching, reducing redundant API calls by an estimated 30% and improving UI responsiveness.",
-      "Managed complex client-side state using Redux and Zustand across large multi-portal applications with distinct user role permissions.",
-      "Collaborated closely with backend engineers and QA to deliver pixel-perfect, accessible, and high-performance responsive web layouts.",
+      "Architected enterprise React.js and TypeScript web applications serving 50,000+ active monthly users with 99.9% system uptime.",
+      "Reduced initial page load time by 35% and optimized JavaScript bundle size by 28% through lazy loading, code-splitting, and memoization.",
+      "Integrated Zustand and TanStack Query state management pipelines to eliminate redundant network requests and enforce state persistence.",
+      "Partnered with backend teams to integrate Node.js/Express.js RESTful API endpoints and optimize client-side data handling pipelines.",
+      "Automated continuous integration and deployment (CI/CD) pipelines using GitHub Actions to maintain seamless weekly releases.",
+    ],
+    metrics: [
+      { label: "Focus", value: "Frontend Architect" },
+      { label: "Core Tech", value: "React & TypeScript" },
+      { label: "Server Caching", value: "TanStack Query" },
+    ],
+  },
+  {
+    company: "Freelance Frontend Developer",
+    role: "Independent Contractor",
+    location: "Remote",
+    period: "Oct 2023 - Dec 2023",
+    highlights: [
+      "Engineered and deployed 5+ high-converting single-page landing applications using React.js, TypeScript, and Tailwind CSS.",
+      "Improved mobile viewport responsiveness and WCAG 2.1 accessibility standards, driving a 20% increase in lead conversion rates.",
+      "Integrated custom client-side form validations, dynamic UI sections, and asynchronous REST APIs to ensure 99.9% submission accuracy.",
+    ],
+    metrics: [
+      { label: "Focus", value: "Single-Page Apps" },
+      { label: "Core Tech", value: "React & Tailwind" },
+      { label: "Accessibility", value: "WCAG 2.1 Compliance" },
     ],
   },
 ];
 
 const PROJECTS_DATA = [
   {
-    title: "Workflow Management System",
-    year: "2024",
+    title: "Employee Onboarding & KYC Management System",
+    year: "Mar 2025 – Present",
     description:
-      "A dynamic, high-performance web solution built to orchestrate enterprise-level workflow automations without code changes.",
+      "An enterprise contractor onboarding platform featuring automated KYC document verification and status tracking.",
     features: [
-      "Built a JSON-driven dynamic form builder in React.js (JSX), allowing non-developers to configure custom form fields and logical rules dynamically.",
-      "Engineered highly reusable, modular React components for form rendering, field validation, and multi-step transitions using JavaScript ES6+.",
-      "Managed complex multi-step user-state flows using Zustand, ensuring extremely predictable UI behavior, lightweight bundles, and simple debugging.",
+      "Spearheaded an enterprise contractor onboarding platform featuring automated KYC document verification and status tracking.",
+      "Implemented Granular Role-Based Access Control (RBAC) dashboards for HR managers, compliance approvers, and system admins.",
+      "Reduced manual document verification processing time by 45% by engineering dynamic form automation and real-time REST API flows.",
     ],
     tech: [
-      "React.js (JSX)",
-      "JavaScript",
+      "React.js",
+      "TypeScript",
+      "Zustand",
+      "Tailwind CSS",
+      "REST APIs",
+      "KYC Automation",
+      "RBAC",
+    ],
+  },
+  {
+    title: "Workflow Management System",
+    year: "Feb 2024 – Feb 2025",
+    description:
+      "A JSON-driven dynamic form engine and multi-step wizard workflow system built for enterprise operation workflows.",
+    features: [
+      "Engineered a JSON-driven dynamic form engine in React.js and TypeScript for internal enterprise operation workflows.",
+      "Utilized TypeScript generics and strict interface contracts to construct reusable form components, reducing runtime errors by 30%.",
+      "Managed multi-step wizard workflows with Zustand state containers to guarantee predictable application behavior.",
+    ],
+    tech: [
+      "React.js (TSX)",
+      "TypeScript",
       "Zustand",
       "Tailwind CSS",
       "JSON Schema",
@@ -139,59 +190,20 @@ const PROJECTS_DATA = [
   },
   {
     title: "Property Management Platform",
-    year: "2024",
+    year: "Dec 2023 – Jan 2024",
     description:
-      "An exhaustive, role-specific multi-portal real estate system serving distinct dashboards for four major user personas.",
+      "A role-specific multi-portal real estate system featuring protected routes and a responsive design system.",
     features: [
-      "Designed and coded four role-specific portals (Admin, Client, Landlord, Tenant) incorporating protected routing and permission-based UI rendering.",
-      "Built fully typed, highly structured component architectures in React + TypeScript (TSX) to represent user states and dashboard layouts.",
-      "Styled unified layouts using Tailwind CSS, ensuring pixel-perfect consistency across interfaces while supporting a dynamic admin-configurable theming system.",
+      "Developed 4 role-specific web portals in React.js featuring protected client-side routes and centralized Zustand state management.",
+      "Constructed a responsive design system leveraging Tailwind CSS, ensuring 100% cross-browser visual consistency.",
     ],
     tech: [
-      "React.js (TSX)",
+      "React.js",
       "TypeScript",
-      "Tailwind CSS",
       "Zustand",
-      "React Router",
-      "REST APIs",
-    ],
-  },
-  {
-    title: "People Manpower Onboarding Platform",
-    year: "2023 - 2024",
-    description:
-      "An enterprise employee lifecycle system designed for seamless verification, automated payroll, and regional manager control.",
-    features: [
-      "Engineered an interactive multi-step KYC validation process that streamlines employee verification, visual approvals, and data security.",
-      "Developed dedicated operational dashboards and workflows for Regional Managers, facilitating quick staff allocation and localized control.",
-      "Integrated automated payroll frameworks and comp tracking using React.js (JSX) and Redux to secure regional salary computations.",
-    ],
-    tech: [
-      "React.js (JSX)",
-      "JavaScript",
-      "Redux",
       "Tailwind CSS",
-      "REST APIs",
-      "KYC Integration",
-    ],
-  },
-  {
-    title: "WebRTC Drone Live Monitoring & AI Platform",
-    year: "2024",
-    description:
-      "A high-end telemetries app providing real-time WebRTC video streams, WebSocket coordinates, and intelligent AI drone reports.",
-    features: [
-      "Implemented WebRTC live data transfer and WebSockets connection to stream real-time drone coordinates and camera footage with minimal latency.",
-      "Integrated AI generation models to analyze flown areas, producing comprehensive inspections reports and flight summaries.",
-      "Coded responsive interactive map visualizations using Leaflet/Mapbox and Tailwind CSS to overlay live telemetry vectors and flight paths.",
-    ],
-    tech: [
-      "React.js (JSX)",
-      "JavaScript",
-      "WebRTC",
-      "WebSockets",
-      "AI Reporting",
-      "Tailwind CSS",
+      "Protected Routing",
+      "Responsive Design",
     ],
   },
 ];
@@ -610,7 +622,7 @@ function App() {
                   lineHeight: 1.6,
                 }}
               >
-                A high-performing **Frontend Developer with 2+ years of
+                A high-performing **Frontend Developer with 3+ years of
                 experience** specializing in building highly responsive React
                 (JSX/TSX) web applications. I take complete ownership of the
                 frontend lifecycle—from direct client management and
@@ -812,7 +824,7 @@ function App() {
                 >
                   I am a passionate developer who thrives at the intersection of
                   robust programming and rich, smooth, and clean user
-                  experience. Over the last **2+ years**, I have designed
+                  experience. Over the last **3+ years**, I have designed
                   interactive web frontends, developed custom rendering systems
                   in React (primarily in JSX, with specialized TSX platforms),
                   and engineered solutions that boost performance and improve
@@ -869,7 +881,7 @@ function App() {
                         Experience
                       </div>
                       <div style={{ fontWeight: 700, color: "white" }}>
-                        2+ Years Active
+                        3+ Years Active
                       </div>
                     </div>
                   </div>
@@ -1200,98 +1212,173 @@ function App() {
               ></div>
             </div>
 
-            {/* Timeline */}
-            <div className="timeline">
-              {EXPERIENCE_DATA.map((exp, idx) => (
+            {/* Experience Dashboard Console */}
+            <div style={{ display: "flex", flexDirection: "column", gap: "2.5rem" }}>
+              {EXPERIENCE_DATA.map((exp) => (
                 <div
                   key={exp.company}
-                  className={`timeline-item ${idx % 2 === 0 ? "timeline-item-left" : "timeline-item-right"}`}
+                  className="experience-dashboard"
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "1fr",
+                    gap: "2.5rem",
+                    padding: "2.5rem",
+                    textAlign: "left",
+                  }}
                 >
-                  <div
-                    className="glass-card"
-                    style={{ padding: "2rem", textAlign: "left" }}
-                  >
-                    {/* Period Badge */}
-                    <div
-                      style={{
-                        display: "inline-flex",
-                        alignItems: "center",
-                        gap: "0.4rem",
-                        background: "rgba(6, 182, 212, 0.1)",
-                        border: "1px solid rgba(6, 182, 212, 0.2)",
-                        padding: "0.3rem 0.8rem",
-                        borderRadius: "9999px",
-                        color: "var(--color-secondary)",
-                        fontSize: "0.8rem",
-                        fontWeight: 600,
-                        marginBottom: "1rem",
-                      }}
-                    >
-                      <Calendar size={12} />
-                      <span>{exp.period}</span>
-                    </div>
+                  {/* Left Column: Role Details & Core Metrics */}
+                  <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                    <div>
+                      {/* Period Badge */}
+                      <div
+                        style={{
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.4rem",
+                          background: "rgba(6, 182, 212, 0.1)",
+                          border: "1px solid rgba(6, 182, 212, 0.2)",
+                          padding: "0.4rem 1rem",
+                          borderRadius: "9999px",
+                          color: "var(--color-secondary)",
+                          fontSize: "0.85rem",
+                          fontWeight: 600,
+                          marginBottom: "1.25rem",
+                        }}
+                      >
+                        <Calendar size={14} />
+                        <span>{exp.period}</span>
+                      </div>
 
-                    <h3
-                      style={{
-                        fontSize: "1.5rem",
-                        color: "white",
-                        marginBottom: "0.25rem",
-                        fontFamily: "var(--font-heading)",
-                      }}
-                    >
-                      {exp.role}
-                    </h3>
+                      <h3
+                        style={{
+                          fontSize: "2rem",
+                          color: "white",
+                          marginBottom: "0.5rem",
+                          fontFamily: "var(--font-heading)",
+                          fontWeight: 800,
+                        }}
+                      >
+                        {exp.role}
+                      </h3>
 
-                    <div
-                      style={{
-                        display: "flex",
-                        flexWrap: "wrap",
-                        gap: "1rem",
-                        fontSize: "0.875rem",
-                        color: "var(--text-muted)",
-                        marginBottom: "1.5rem",
-                        borderBottom: "1px solid rgba(255, 255, 255, 0.05)",
-                        paddingBottom: "1rem",
-                      }}
-                    >
-                      <span style={{ fontWeight: 600, color: "white" }}>
-                        {exp.company}
-                      </span>
-                      <span>•</span>
-                      <span
+                      <div
+                        style={{
+                          fontSize: "1.25rem",
+                          fontWeight: 700,
+                          color: "white",
+                          display: "flex",
+                          alignItems: "center",
+                          gap: "0.5rem",
+                          marginBottom: "1rem",
+                        }}
+                      >
+                        <span className="gradient-text">{exp.company}</span>
+                      </div>
+
+                      <div
                         style={{
                           display: "flex",
                           alignItems: "center",
-                          gap: "0.25rem",
+                          gap: "0.5rem",
+                          fontSize: "0.95rem",
+                          color: "var(--text-muted)",
                         }}
                       >
-                        <MapPin size={12} />
-                        {exp.location}
-                      </span>
+                        <MapPin size={16} style={{ color: "var(--color-secondary)" }} />
+                        <span>{exp.location}</span>
+                      </div>
                     </div>
 
-                    {/* Highlights Bullet List */}
-                    <ul
+                    {/* Metrics Grid */}
+                    {exp.metrics && (
+                      <div
+                        style={{
+                          display: "grid",
+                          gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))",
+                          gap: "1rem",
+                          marginTop: "1rem",
+                          borderTop: "1px solid rgba(255, 255, 255, 0.08)",
+                          paddingTop: "1.5rem",
+                        }}
+                      >
+                        {exp.metrics.map((metric, mIdx) => (
+                          <div key={mIdx} className="metric-card">
+                            <div style={{ fontSize: "0.75rem", color: "var(--text-muted)" }}>{metric.label}</div>
+                            <div style={{ fontWeight: 700, color: "white", fontSize: "0.95rem", marginTop: "0.25rem" }}>{metric.value}</div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Right Column: Milestones & Accomplishments */}
+                  <div
+                    className="experience-main"
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: "1.5rem",
+                    }}
+                  >
+                    <h4
+                      style={{
+                        fontSize: "1.1rem",
+                        textTransform: "uppercase",
+                        letterSpacing: "0.1em",
+                        color: "var(--color-secondary)",
+                        marginBottom: "0.5rem",
+                        fontWeight: 700,
+                      }}
+                    >
+                      Key Accomplishments
+                    </h4>
+                    <div
                       style={{
                         display: "flex",
                         flexDirection: "column",
-                        gap: "0.75rem",
-                        paddingLeft: "1.25rem",
+                        gap: "1.25rem",
                       }}
                     >
                       {exp.highlights.map((h, i) => (
-                        <li
+                        <div
                           key={i}
+                          className="contribution-item"
                           style={{
-                            color: "var(--text-muted)",
-                            fontSize: "0.95rem",
-                            lineHeight: "1.6",
+                            display: "flex",
+                            gap: "1rem",
+                            alignItems: "flex-start",
                           }}
                         >
-                          {h}
-                        </li>
+                          <div
+                            style={{
+                              background: "rgba(139, 92, 246, 0.15)",
+                              border: "1px solid rgba(139, 92, 246, 0.3)",
+                              borderRadius: "50%",
+                              width: "24px",
+                              height: "24px",
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                              color: "var(--color-primary)",
+                              flexShrink: 0,
+                              marginTop: "3px",
+                            }}
+                          >
+                            <CheckCircle2 size={14} />
+                          </div>
+                          <p
+                            style={{
+                              color: "var(--text-main)",
+                              fontSize: "1rem",
+                              lineHeight: "1.6",
+                              margin: 0,
+                            }}
+                          >
+                            {h}
+                          </p>
+                        </div>
                       ))}
-                    </ul>
+                    </div>
                   </div>
                 </div>
               ))}
