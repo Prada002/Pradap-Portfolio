@@ -151,7 +151,7 @@ const EXPERIENCE_DATA = [
 const PROJECTS_DATA = [
   {
     title: "Employee Onboarding & KYC Management System",
-    year: "Mar 2025 – Present",
+    year: "Mar 2026 – Present",
     description:
       "An enterprise contractor onboarding platform featuring automated KYC document verification and status tracking.",
     features: [
@@ -171,7 +171,7 @@ const PROJECTS_DATA = [
   },
   {
     title: "Workflow Management System",
-    year: "Feb 2024 – Feb 2025",
+    year: "Feb 2025 – Feb 2026",
     description:
       "A JSON-driven dynamic form engine and multi-step wizard workflow system built for enterprise operation workflows.",
     features: [
@@ -190,7 +190,7 @@ const PROJECTS_DATA = [
   },
   {
     title: "Property Management Platform",
-    year: "Dec 2023 – Jan 2024",
+    year: "Dec 2023 – Jan 2025",
     description:
       "A role-specific multi-portal real estate system featuring protected routes and a responsive design system.",
     features: [
@@ -203,6 +203,25 @@ const PROJECTS_DATA = [
       "Zustand",
       "Tailwind CSS",
       "Protected Routing",
+      "Responsive Design",
+    ],
+  },
+  {
+    title: "Freelance Web Developer & UI Designer",
+    year: "Oct 2023 – Dec 2023",
+    description:
+      "Engineered and deployed multiple high-converting responsive landing pages and static web applications for diverse clients using React.js, Next.js, and JSX.",
+    features: [
+      "Engineered 5+ responsive landing pages and single-page applications optimized for high SEO performance and speed.",
+      "Leveraged Next.js Static Site Generation (SSG) and Server-Side Rendering (SSR) to reduce time-to-interactive by 40%.",
+      "Designed fluid layouts using CSS Grid/Flexbox and Tailwind CSS with custom micro-animations.",
+    ],
+    tech: [
+      "React.js",
+      "Next.js",
+      "JSX",
+      "Tailwind CSS",
+      "SEO Optimization",
       "Responsive Design",
     ],
   },
@@ -391,7 +410,7 @@ function App() {
               alignItems: "center",
               gap: "0.5rem",
               textDecoration: "none",
-              color: "white",
+              color: "var(--text-main)",
               fontWeight: 800,
               fontSize: "1.25rem",
               fontFamily: "var(--font-heading)",
@@ -461,7 +480,7 @@ function App() {
             style={{
               background: "none",
               border: "none",
-              color: "white",
+              color: "var(--text-main)",
               cursor: "pointer",
               display: "block",
             }}
@@ -578,7 +597,7 @@ function App() {
               <h1
                 style={{
                   fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                  color: "white",
+                  color: "var(--text-main)",
                   marginBottom: "1rem",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
@@ -643,7 +662,7 @@ function App() {
                   <ArrowRight size={18} />
                 </a>
                 <a
-                  href="https://drive.google.com/file/d/1UtwYNb_TfWT_E6biLXOvvNDv2dWIOF7h/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1GZJgO3teVMxx82jsllA4LtpnZGEvOMLS/view?usp=sharing"
                   download
                   target="_blank"
                   className="btn btn-secondary"
@@ -684,7 +703,7 @@ function App() {
                     overflow: "hidden",
                     position: "relative",
                     background: "var(--bg-secondary)",
-                    border: "1px solid rgba(255, 255, 255, 0.1)",
+                    border: "1px solid var(--glass-border)",
                   }}
                 >
                   <img
@@ -714,7 +733,7 @@ function App() {
                     <div
                       style={{
                         fontWeight: 700,
-                        color: "white",
+                        color: "var(--text-main)",
                         fontSize: "1rem",
                         fontFamily: "var(--font-heading)",
                       }}
@@ -765,7 +784,7 @@ function App() {
               <h2
                 style={{
                   fontSize: "2.5rem",
-                  color: "white",
+                  color: "var(--text-main)",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
                 }}
@@ -801,7 +820,7 @@ function App() {
                 <h3
                   style={{
                     fontSize: "1.75rem",
-                    color: "white",
+                    color: "var(--text-main)",
                     marginBottom: "1.25rem",
                     display: "flex",
                     alignItems: "center",
@@ -880,7 +899,7 @@ function App() {
                       >
                         Experience
                       </div>
-                      <div style={{ fontWeight: 700, color: "white" }}>
+                      <div style={{ fontWeight: 700, color: "var(--text-main)" }}>
                         3+ Years Active
                       </div>
                     </div>
@@ -912,7 +931,7 @@ function App() {
                       >
                         Current Role
                       </div>
-                      <div style={{ fontWeight: 700, color: "white" }}>
+                      <div style={{ fontWeight: 700, color: "var(--text-main)" }}>
                         Software Developer
                       </div>
                     </div>
@@ -932,7 +951,7 @@ function App() {
                 <h3
                   style={{
                     fontSize: "1.75rem",
-                    color: "white",
+                    color: "var(--text-main)",
                     marginBottom: "1.5rem",
                     display: "flex",
                     alignItems: "center",
@@ -972,7 +991,7 @@ function App() {
                     <h4
                       style={{
                         fontSize: "1.25rem",
-                        color: "white",
+                        color: "var(--text-main)",
                         fontWeight: 700,
                       }}
                     >
@@ -980,7 +999,7 @@ function App() {
                     </h4>
                     <span
                       style={{
-                        background: "rgba(255, 255, 255, 0.05)",
+                        background: "var(--bg-tertiary)",
                         padding: "0.2rem 0.75rem",
                         borderRadius: "999px",
                         fontSize: "0.8rem",
@@ -1036,7 +1055,7 @@ function App() {
               <h2
                 style={{
                   fontSize: "2.5rem",
-                  color: "white",
+                  color: "var(--text-main)",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
                 }}
@@ -1092,11 +1111,11 @@ function App() {
                     border: "1px solid",
                     borderColor:
                       skillCategory === cat.id
-                        ? "var(--color-secondary)"
-                        : "rgba(255, 255, 255, 0.1)",
+                        ? "var(--color-primary)"
+                        : "var(--glass-border)",
                     background:
                       skillCategory === cat.id
-                        ? "rgba(6, 182, 212, 0.15)"
+                        ? "var(--color-primary)"
                         : "rgba(255, 255, 255, 0.02)",
                     color:
                       skillCategory === cat.id ? "white" : "var(--text-muted)",
@@ -1137,7 +1156,7 @@ function App() {
                       marginBottom: "0.5rem",
                     }}
                   >
-                    <span style={{ fontWeight: 700, color: "white" }}>
+                    <span style={{ fontWeight: 700, color: "var(--text-main)" }}>
                       {skill.name}
                     </span>
                     <span
@@ -1156,7 +1175,7 @@ function App() {
                     style={{
                       height: "6px",
                       width: "100%",
-                      background: "rgba(255, 255, 255, 0.05)",
+                      background: "var(--bg-tertiary)",
                       borderRadius: "3px",
                       overflow: "hidden",
                     }}
@@ -1193,7 +1212,7 @@ function App() {
               <h2
                 style={{
                   fontSize: "2.5rem",
-                  color: "white",
+                  color: "var(--text-main)",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
                 }}
@@ -1252,7 +1271,7 @@ function App() {
                       <h3
                         style={{
                           fontSize: "2rem",
-                          color: "white",
+                          color: "var(--text-main)",
                           marginBottom: "0.5rem",
                           fontFamily: "var(--font-heading)",
                           fontWeight: 800,
@@ -1265,7 +1284,7 @@ function App() {
                         style={{
                           fontSize: "1.25rem",
                           fontWeight: 700,
-                          color: "white",
+                          color: "var(--text-main)",
                           display: "flex",
                           alignItems: "center",
                           gap: "0.5rem",
@@ -1297,14 +1316,14 @@ function App() {
                           gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))",
                           gap: "1rem",
                           marginTop: "1rem",
-                          borderTop: "1px solid rgba(255, 255, 255, 0.08)",
+                          borderTop: "1px solid var(--glass-border)",
                           paddingTop: "1.5rem",
                         }}
                       >
                         {exp.metrics.map((metric, mIdx) => (
                           <div key={mIdx} className="metric-card">
                             <div style={{ fontSize: "0.75rem", color: "var(--text-muted)" }}>{metric.label}</div>
-                            <div style={{ fontWeight: 700, color: "white", fontSize: "0.95rem", marginTop: "0.25rem" }}>{metric.value}</div>
+                            <div style={{ fontWeight: 700, color: "var(--text-main)", fontSize: "0.95rem", marginTop: "0.25rem" }}>{metric.value}</div>
                           </div>
                         ))}
                       </div>
@@ -1402,7 +1421,7 @@ function App() {
               <h2
                 style={{
                   fontSize: "2.5rem",
-                  color: "white",
+                  color: "var(--text-main)",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
                 }}
@@ -1467,10 +1486,10 @@ function App() {
                       >
                         {proj.year} Product
                       </span>
-                      <span
+                      {/* <span
                         style={{
-                          background: "rgba(255, 255, 255, 0.03)",
-                          border: "1px solid rgba(255, 255, 255, 0.05)",
+                          background: "var(--bg-tertiary)",
+                          border: "1px solid var(--glass-border)",
                           padding: "0.2rem 0.6rem",
                           borderRadius: "4px",
                           fontSize: "0.75rem",
@@ -1478,13 +1497,13 @@ function App() {
                         }}
                       >
                         Production Case Study
-                      </span>
+                      </span> */}
                     </div>
 
                     <h3
                       style={{
                         fontSize: "1.75rem",
-                        color: "white",
+                        color: "var(--text-main)",
                         marginBottom: "1rem",
                         fontFamily: "var(--font-heading)",
                       }}
@@ -1534,7 +1553,7 @@ function App() {
                         display: "flex",
                         flexWrap: "wrap",
                         gap: "0.5rem",
-                        borderTop: "1px solid rgba(255, 255, 255, 0.05)",
+                        borderTop: "1px solid var(--glass-border)",
                         paddingTop: "1.25rem",
                       }}
                     >
@@ -1576,7 +1595,7 @@ function App() {
               <h2
                 style={{
                   fontSize: "2.5rem",
-                  color: "white",
+                  color: "var(--text-main)",
                   fontFamily: "var(--font-heading)",
                   fontWeight: 800,
                 }}
@@ -1628,7 +1647,7 @@ function App() {
                   <h3
                     style={{
                       fontSize: "1.5rem",
-                      color: "white",
+                      color: "var(--text-main)",
                       marginBottom: "1.5rem",
                       fontFamily: "var(--font-heading)",
                     }}
@@ -1754,7 +1773,7 @@ function App() {
                   <h3
                     style={{
                       fontSize: "1.25rem",
-                      color: "white",
+                      color: "var(--text-main)",
                       marginBottom: "1.25rem",
                       fontFamily: "var(--font-heading)",
                     }}
@@ -1800,7 +1819,7 @@ function App() {
                 <h3
                   style={{
                     fontSize: "1.5rem",
-                    color: "white",
+                    color: "var(--text-main)",
                     marginBottom: "1.5rem",
                     textAlign: "left",
                     fontFamily: "var(--font-heading)",
@@ -1915,7 +1934,7 @@ function App() {
       {/* FOOTER */}
       <footer
         style={{
-          borderTop: "1px solid rgba(255, 255, 255, 0.05)",
+          borderTop: "1px solid var(--glass-border)",
           padding: "2.5rem 0",
           background: "var(--bg-primary)",
           zIndex: 10,
@@ -1933,7 +1952,7 @@ function App() {
           <div
             style={{
               fontWeight: 700,
-              color: "white",
+              color: "var(--text-main)",
               fontSize: "1.1rem",
               fontFamily: "var(--font-heading)",
             }}
@@ -1969,6 +1988,7 @@ function App() {
         }
 
         .skill-filter-btn:hover {
+          background: var(--color-primary) !important;
           border-color: var(--color-primary) !important;
           color: white !important;
         }
