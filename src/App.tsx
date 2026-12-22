@@ -68,161 +68,211 @@ const LinkedinIcon = ({
 
 // Resume data structures
 const SKILLS_DATA = [
-  // React Ecosystem (react)
-  { name: "React.js", category: "react", level: 95 },
-  { name: "Next.js", category: "react", level: 90 },
-  { name: "Redux Toolkit", category: "react", level: 90 },
-  { name: "Zustand", category: "react", level: 90 },
-  { name: "TanStack Query", category: "react", level: 95 },
-  { name: "React Router", category: "react", level: 90 },
-  { name: "Custom Hooks", category: "react", level: 95 },
-  { name: "Component Architecture", category: "react", level: 90 },
-  { name: "Context API", category: "react", level: 95 },
-
-  // Frontend Core (frontend)
-  { name: "TypeScript", category: "frontend", level: 95 },
+  // Languages, Core Web & Frontend (frontend)
+  { name: "React.js", category: "frontend", level: 95 },
+  { name: "Next.js", category: "frontend", level: 90 },
   { name: "JavaScript (ES6+)", category: "frontend", level: 95 },
-  { name: "HTML5 / CSS3", category: "frontend", level: 90 },
-  { name: "SCSS / SASS", category: "frontend", level: 85 },
-  { name: "Responsive Web Design", category: "frontend", level: 95 },
+  { name: "TypeScript", category: "frontend", level: 95 },
+  { name: "HTML5 & CSS3", category: "frontend", level: 95 },
+  { name: "SCSS", category: "frontend", level: 90 },
+  { name: "React Router", category: "frontend", level: 90 },
+  { name: "React Hooks", category: "frontend", level: 95 },
   { name: "Tailwind CSS", category: "frontend", level: 95 },
-  { name: "Bootstrap", category: "frontend", level: 85 },
-  { name: "Web Vitals Optimization", category: "frontend", level: 90 },
+  { name: "Material UI", category: "frontend", level: 95 },
+  { name: "Ant Design", category: "frontend", level: 90 },
+  { name: "Bootstrap", category: "frontend", level: 90 },
+  { name: "Design Systems", category: "frontend", level: 90 },
+  { name: "Responsive & Cross-Browser UI", category: "frontend", level: 95 },
+  { name: "Accessibility", category: "frontend", level: 90 },
 
-  // Backend & DB (backend)
-  { name: "Node.js", category: "backend", level: 80 },
-  { name: "Express.js", category: "backend", level: 80 },
-  { name: "RESTful Architecture", category: "backend", level: 95 },
-  { name: "MySQL", category: "backend", level: 80 },
+  // State & Data (state)
+  { name: "Redux Toolkit", category: "state", level: 92 },
+  { name: "Redux Saga", category: "state", level: 88 },
+  { name: "Zustand", category: "state", level: 95 },
+  { name: "TanStack Query", category: "state", level: 95 },
+  { name: "Context API", category: "state", level: 95 },
+  { name: "REST APIs", category: "state", level: 95 },
+  { name: "Axios", category: "state", level: 95 },
+  { name: "WebSockets", category: "state", level: 90 },
+
+  // Performance, Quality & Testing (quality)
+  { name: "Web Performance Optimization", category: "quality", level: 92 },
+  { name: "Code Splitting & Memoization", category: "quality", level: 92 },
+  { name: "Error Boundaries", category: "quality", level: 90 },
+  { name: "Server-Side Rendering (SSR)", category: "quality", level: 88 },
+  { name: "SEO", category: "quality", level: 88 },
+  { name: "Jest & Unit Testing", category: "quality", level: 85 },
+  { name: "Developer Testing & Debugging", category: "quality", level: 90 },
+
+  // Backend & Integrations (backend)
+  { name: "Node.js", category: "backend", level: 78 },
+  { name: "Express.js", category: "backend", level: 78 },
   { name: "MongoDB", category: "backend", level: 75 },
-  { name: "CRUD Operations", category: "backend", level: 90 },
+  { name: "Recharts", category: "backend", level: 90 },
+  { name: "Google Maps API", category: "backend", level: 88 },
+  { name: "JWT Authentication", category: "backend", level: 90 },
 
-  // Tools & Other (tools)
-  { name: "Git & GitHub", category: "tools", level: 90 },
+  // Tools, Practices & AI (tools)
+  { name: "Git", category: "tools", level: 92 },
   { name: "GitHub Actions", category: "tools", level: 85 },
   { name: "CI/CD Pipelines", category: "tools", level: 85 },
-  { name: "Vite", category: "tools", level: 90 },
-  { name: "Webpack", category: "tools", level: 80 },
-  { name: "Postman", category: "tools", level: 85 },
-  { name: "VS Code", category: "tools", level: 95 },
+  { name: "Vite", category: "tools", level: 92 },
+  { name: "Webpack", category: "tools", level: 82 },
+  { name: "Postman", category: "tools", level: 90 },
+  { name: "Claude Code", category: "tools", level: 90 },
   { name: "GitHub Copilot", category: "tools", level: 90 },
-  { name: "Claude AI", category: "tools", level: 90 },
-  { name: "Google AI Studio", category: "tools", level: 85 },
-  { name: "AWS Fundamentals", category: "tools", level: 75 },
+  { name: "Antigravity", category: "tools", level: 90 },
 ];
 
 const EXPERIENCE_DATA = [
   {
     company: "Codoid Innovations Pvt Ltd",
-    role: "Software Developer",
-    location: "Chennai, India",
-    period: "Dec 2023 - Present",
+    role: "Software Developer (Frontend, React.js)",
+    location: "Chennai, Tamil Nadu",
+    period: "Dec 2023 – Oct 2026",
     highlights: [
-      "Architected enterprise React.js and TypeScript web applications serving 50,000+ active monthly users with 99.9% system uptime.",
-      "Reduced initial page load time by 35% and optimized JavaScript bundle size by 28% through lazy loading, code-splitting, and memoization.",
-      "Integrated Zustand and TanStack Query state management pipelines to eliminate redundant network requests and enforce state persistence.",
-      "Partnered with backend teams to integrate Node.js/Express.js RESTful API endpoints and optimize client-side data handling pipelines.",
-      "Automated continuous integration and deployment (CI/CD) pipelines using GitHub Actions to maintain seamless weekly releases.",
+      "Architected scalable, role-based React.js and TypeScript applications with protected routing, dynamic theme and logo switching, and reusable component hierarchies.",
+      "Designed state management with Zustand, Redux Toolkit, Redux Saga, and TanStack Query, separating server-state caching from complex asynchronous client workflows.",
+      "Engineered REST API integration layers with Axios and TanStack Query, including JWT-authenticated routing, retry logic, request deduplication, and fallback states.",
+      "Built real-time WebSocket data streaming with automatic reconnection and combined REST/WebSocket state synchronization.",
+      "Improved web performance with code splitting, useMemo, React.memo, intelligent caching, and removal of unused dependencies to reduce re-renders and bundle size.",
+      "Implemented input validation, React error boundaries, and clear user-facing error feedback to prevent uncaught runtime failures.",
+      "Performed developer testing and wrote unit tests with Jest for React components to catch regressions before release.",
+      "Delivered responsive, accessible, cross-browser interfaces with Material UI, Ant Design, Tailwind CSS, and SCSS design systems.",
     ],
     metrics: [
-      { label: "Focus", value: "Frontend Architect" },
-      { label: "Core Tech", value: "React & TypeScript" },
-      { label: "Server Caching", value: "TanStack Query" },
-    ],
-  },
-  {
-    company: "Freelance Frontend Developer",
-    role: "Independent Contractor",
-    location: "Remote",
-    period: "Oct 2023 - Dec 2023",
-    highlights: [
-      "Engineered and deployed 5+ high-converting single-page landing applications using React.js, TypeScript, and Tailwind CSS.",
-      "Improved mobile viewport responsiveness and WCAG 2.1 accessibility standards, driving a 20% increase in lead conversion rates.",
-      "Integrated custom client-side form validations, dynamic UI sections, and asynchronous REST APIs to ensure 99.9% submission accuracy.",
-    ],
-    metrics: [
-      { label: "Focus", value: "Single-Page Apps" },
-      { label: "Core Tech", value: "React & Tailwind" },
-      { label: "Accessibility", value: "WCAG 2.1 Compliance" },
+      { label: "Focus", value: "Frontend, React.js" },
+      { label: "Core Stack", value: "React, Next.js & TS" },
+      { label: "State & Data", value: "Zustand, Redux, Query" },
+      { label: "Real-Time", value: "REST & WebSockets" },
     ],
   },
 ];
 
 const PROJECTS_DATA = [
   {
-    title: "Employee Onboarding & KYC Management System",
-    year: "Mar 2026 – Present",
+      title: "KYC Onboarding Application",
+      year: "Jun 2026 – Oct 2026",
+      description:
+      "An enterprise employee onboarding platform featuring automated multi-provider KYC verification, resilient error-handling workflows, and predictable asynchronous state management.",
+      features: [
+        "Integrated 3 third-party verification APIs (Aadhaar, PAN, and bank) to verify and auto-fill employee details.",
+        "Designed onboarding workflows with error handling and fallbacks to reduce manual data-entry errors.",
+        "Managed asynchronous data flows and predictable state with Redux Toolkit and Redux Saga.",
+        "Built responsive, accessible screens with Material UI, Ant Design, and Bootstrap.",
+      ],
+        tech: [
+          "React.js",
+          "JavaScript",
+          "Redux Toolkit",
+          "Redux Saga",
+          "Material UI",
+          "Ant Design",
+          "Bootstrap",
+        ],
+  },
+  {
+    title: "Workflow Management System (Full Stack Developer)",
+    year: "Mar 2025 – Jan 2026",
     description:
-      "An enterprise contractor onboarding platform featuring automated KYC document verification and status tracking.",
+    "A full-stack dynamic stage and input builder with drag-and-drop task assignment, Node.js/MongoDB REST APIs, high-performance JSON rendering, and Recharts ticket analytics.",
     features: [
-      "Spearheaded an enterprise contractor onboarding platform featuring automated KYC document verification and status tracking.",
-      "Implemented Granular Role-Based Access Control (RBAC) dashboards for HR managers, compliance approvers, and system admins.",
-      "Reduced manual document verification processing time by 45% by engineering dynamic form automation and real-time REST API flows.",
+      "Built a dynamic stage and input builder that maps form fields from object keys without hard-coded references, with drag-and-drop task assignment.",
+      "Developed REST APIs with Node.js and Express.js, storing workflow and task data in MongoDB.",
+      "Rendered large JSON payloads without blocking the main thread, using memoization, code splitting, and caching.",
+      "Built a Recharts analytics dashboard tracking created, completed, reverted, and rejected tickets, including rejection reasons.",
+      "Architected a modular, accessible component hierarchy and reduced unnecessary re-renders with efficient state updates.",
+    ],
+    tech: [
+      "React.js",
+      "JavaScript",
+      "Zustand",
+      "TanStack Query",
+      "Material UI",
+      "Bootstrap",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Recharts",
+    ],
+  },
+  {
+    title: "IVF Hospital Management System",
+    year: "Feb 2026 – May 2026",
+    description:
+    "A fertility clinic management system featuring real-time doctor scheduling, a 21-day IVF treatment calendar, pharmacy tracking, educational modules, and reporting dashboards.",
+    features: [
+      "Built doctor scheduling with real-time slot allocation and booking conflict detection.",
+      "Developed a 21-day IVF treatment calendar to track cycle progress, daily observations, and milestones.",
+      "Delivered pharmacy and medication tracking, educational video sections, and reporting dashboards in a responsive, accessible Material UI interface.",
     ],
     tech: [
       "React.js",
       "TypeScript",
       "Zustand",
-      "Tailwind CSS",
-      "REST APIs",
-      "KYC Automation",
-      "RBAC",
+      "TanStack Query",
+      "Material UI",
+      "Bootstrap",
     ],
   },
   {
-    title: "Workflow Management System",
-    year: "Feb 2025 – Feb 2026",
+    title: "AI Drone Monitoring Control Room",
+    year: "Jan 2025 – Feb 2025",
     description:
-      "A JSON-driven dynamic form engine and multi-step wizard workflow system built for enterprise operation workflows.",
+    "A desktop control-room interface delivering low-latency WebSocket telemetry updates and interactive Google Maps geofencing for multi-user drone fleets.",
     features: [
-      "Engineered a JSON-driven dynamic form engine in React.js and TypeScript for internal enterprise operation workflows.",
-      "Utilized TypeScript generics and strict interface contracts to construct reusable form components, reducing runtime errors by 30%.",
-      "Managed multi-step wizard workflows with Zustand state containers to guarantee predictable application behavior.",
-    ],
-    tech: [
-      "React.js (TSX)",
-      "TypeScript",
-      "Zustand",
-      "Tailwind CSS",
-      "JSON Schema",
-      "Vite",
-    ],
-  },
-  {
-    title: "Property Management Platform",
-    year: "Dec 2023 – Jan 2025",
-    description:
-      "A role-specific multi-portal real estate system featuring protected routes and a responsive design system.",
-    features: [
-      "Developed 4 role-specific web portals in React.js featuring protected client-side routes and centralized Zustand state management.",
-      "Constructed a responsive design system leveraging Tailwind CSS, ensuring 100% cross-browser visual consistency.",
+      "Built a desktop control-room interface with low-latency telemetry updates over WebSockets for multi-user drone fleets.",
+      "Integrated Google Maps to define flight paths, operational radii, and geofencing zones.",
+      "Managed live server and client state across modules with TanStack Query and Zustand.",
     ],
     tech: [
       "React.js",
-      "TypeScript",
+      "JavaScript",
+      "WebSockets",
       "Zustand",
-      "Tailwind CSS",
-      "Protected Routing",
-      "Responsive Design",
+      "TanStack Query",
+      "Google Maps API",
+      "Material UI",
+      "Bootstrap",
     ],
   },
   {
-    title: "Freelance Web Developer & UI Designer",
-    year: "Oct 2023 – Dec 2023",
+    title: "Property Management System",
+    year: "Dec 2023 – Dec 2024",
     description:
-      "Engineered and deployed multiple high-converting responsive landing pages and static web applications for diverse clients using React.js, Next.js, and JSX.",
+    "A multi-portal real estate platform with JWT-secured routes, API-driven theme and logo switching, real-time work-order tracking, and a cross-browser SCSS design system.",
     features: [
-      "Engineered 5+ responsive landing pages and single-page applications optimized for high SEO performance and speed.",
-      "Leveraged Next.js Static Site Generation (SSG) and Server-Side Rendering (SSR) to reduce time-to-interactive by 40%.",
-      "Designed fluid layouts using CSS Grid/Flexbox and Tailwind CSS with custom micro-animations.",
+      "Developed 4 web portals with JWT-secured routes, centralized state, and API-driven theme and logo switching.",
+      "Built maintenance work-order tracking with real-time status updates, plus property, tenant, and lease views using REST APIs, Axios, and TanStack Query.",
+      "Created an SCSS design system for consistent cross-browser and tablet-responsive UI.",
     ],
     tech: [
       "React.js",
-      "Next.js",
-      "JSX",
+      "Zustand",
+      "TanStack Query",
+      "Redux Toolkit",
+      "Axios",
+      "Material UI",
       "Tailwind CSS",
-      "SEO Optimization",
-      "Responsive Design",
+      "SCSS",
+    ],
+  },
+  {
+    title: "Landing Pages and Websites",
+    year: "Codoid Innovations",
+    description:
+      "Responsive, SEO-optimized marketing landing pages and websites built with Next.js App Router server-side rendering, structured metadata, and optimistic UI updates.",
+    features: [
+      "Developed 4 responsive, accessible landing pages from design mockups using server-side rendering and reusable components.",
+      "Improved SEO and perceived performance with structured metadata, skeleton loading, and optimistic UI updates.",
+      "Worked with stakeholders to gather requirements and translate design mockups into accurate, maintainable pages.",
+    ],
+    tech: [
+      "Next.js (App Router, SSR)",
+      "TypeScript",
+      "Tailwind CSS",
+      "Material UI",
+      "Ant Design",
     ],
   },
 ];
@@ -238,10 +288,10 @@ function App() {
 
   // Typing typewriter effect strings
   const roles = [
-    "Frontend Developer",
-    "React Specialist",
-    "TypeScript Architect",
-    "State Management Expert",
+    "React.js Frontend Developer",
+    "Next.js & TypeScript Engineer",
+    "State & Real-Time UI Specialist",
+    "Design Systems & Performance",
   ];
 
   const [messageForm, setMessageForm] = useState({
@@ -641,12 +691,17 @@ function App() {
                   lineHeight: 1.6,
                 }}
               >
-                A high-performing **Frontend Developer with 3+ years of
-                experience** specializing in building highly responsive React
-                (JSX/TSX) web applications. I take complete ownership of the
-                frontend lifecycle—from direct client management and
-                requirements gathering to deploying high-performance caching and
-                state systems.
+                <strong style={{ color: "var(--text-main)" }}>
+                  React.js Frontend Developer
+                </strong>{" "}
+                with around{" "}
+                <strong style={{ color: "var(--text-main)" }}>
+                  3 years of experience
+                </strong>{" "}
+                building enterprise web applications with React.js, Next.js,
+                JavaScript (ES6+), and TypeScript. Experienced in role-based
+                portals, dynamic form and workflow engines, analytics
+                dashboards, KYC onboarding, and real-time monitoring interfaces.
               </p>
 
               {/* CTAs */}
@@ -747,7 +802,7 @@ function App() {
                         fontWeight: 600,
                       }}
                     >
-                      Software Developer
+                      Software Developer (Frontend, React.js)
                     </div>
                     <div
                       style={{
@@ -841,13 +896,18 @@ function App() {
                     lineHeight: "1.7",
                   }}
                 >
-                  I am a passionate developer who thrives at the intersection of
-                  robust programming and rich, smooth, and clean user
-                  experience. Over the last **3+ years**, I have designed
-                  interactive web frontends, developed custom rendering systems
-                  in React (primarily in JSX, with specialized TSX platforms),
-                  and engineered solutions that boost performance and improve
-                  application responsiveness.
+                  I am a{" "}
+                  <strong style={{ color: "var(--text-main)" }}>
+                    React.js Frontend Developer
+                  </strong>{" "}
+                  with around 3 years of experience building enterprise web
+                  applications with{" "}
+                  <strong style={{ color: "var(--text-main)" }}>
+                    React.js, Next.js, JavaScript (ES6+), and TypeScript
+                  </strong>
+                  . I have built role-based portals, dynamic form and workflow
+                  engines, analytics dashboards, KYC onboarding workflows, and
+                  real-time WebSocket monitoring interfaces.
                 </p>
                 <p
                   style={{
@@ -856,12 +916,18 @@ function App() {
                     lineHeight: "1.7",
                   }}
                 >
-                  At **Codoid Innovations**, I take charge of full frontend
-                  lifecycles and **directly manage client relationships**:
-                  translating direct client requirements into robust component
-                  code, setting up query-caching strategies with TanStack Query,
-                  and optimizing shared states across multi-role administrative
-                  platforms.
+                  Skilled in{" "}
+                  <strong style={{ color: "var(--text-main)" }}>
+                    Redux Toolkit, Redux Saga, Zustand, TanStack Query, REST
+                    APIs, and WebSockets
+                  </strong>
+                  , I focus on web performance optimization, accessible and
+                  cross-browser UI, Jest unit testing, and reusable design
+                  systems—with working knowledge of{" "}
+                  <strong style={{ color: "var(--text-main)" }}>
+                    Node.js, Express.js, and MongoDB
+                  </strong>
+                  .
                 </p>
 
                 {/* Info Pills */}
@@ -900,7 +966,7 @@ function App() {
                         Experience
                       </div>
                       <div style={{ fontWeight: 700, color: "var(--text-main)" }}>
-                        3+ Years Active
+                        ~3 Years Experience
                       </div>
                     </div>
                   </div>
@@ -929,10 +995,10 @@ function App() {
                           color: "var(--text-muted)",
                         }}
                       >
-                        Current Role
+                        Role
                       </div>
                       <div style={{ fontWeight: 700, color: "var(--text-main)" }}>
-                        Software Developer
+                        Software Developer (React.js)
                       </div>
                     </div>
                   </div>
@@ -1018,8 +1084,7 @@ function App() {
                       marginBottom: "0.25rem",
                     }}
                   >
-                    Bachelor of Engineering in Electronics and Communication
-                    Engineering
+                    B.E. in Electronics and Communication Engineering
                   </p>
 
                   <p
@@ -1031,7 +1096,7 @@ function App() {
                     }}
                   >
                     <MapPin size={12} />
-                    <span>Coimbatore, Tamil Nadu, India</span>
+                    <span>Coimbatore, Tamil Nadu</span>
                   </p>
                 </div>
               </div>
@@ -1069,9 +1134,9 @@ function App() {
                   margin: "0.5rem auto 0",
                 }}
               >
-                A showcase of technical proficiencies across core frontend
-                layers, advanced state managers, build frameworks, and backend
-                integrations.
+                Technical proficiencies across React.js & Next.js frontend
+                engineering, state and real-time data layers, web performance,
+                testing, backend APIs, and AI-assisted development.
               </p>
               <div
                 style={{
@@ -1097,10 +1162,11 @@ function App() {
             >
               {[
                 { id: "all", label: "All Skills" },
-                { id: "react", label: "React Ecosystem" },
-                { id: "frontend", label: "Frontend Core" },
-                { id: "backend", label: "Backend & DB" },
-                { id: "tools", label: "Tools & Other" },
+                { id: "frontend", label: "Frontend & Core Web" },
+                { id: "state", label: "State & Data" },
+                { id: "quality", label: "Performance & Testing" },
+                { id: "backend", label: "Backend & Integrations" },
+                { id: "tools", label: "Tools & AI" },
               ].map((cat) => (
                 <button
                   key={cat.id}
@@ -1435,8 +1501,8 @@ function App() {
                   margin: "0.5rem auto 0",
                 }}
               >
-                A demonstration of software systems built with high typing
-                safety, modular components, and predictable state.
+                Enterprise web applications, real-time monitoring interfaces,
+                and responsive platforms delivered at Codoid Innovations Pvt Ltd.
               </p>
               <div
                 style={{
@@ -1484,7 +1550,7 @@ function App() {
                           letterSpacing: "0.05em",
                         }}
                       >
-                        {proj.year} Product
+                        {proj.year}
                       </span>
                       {/* <span
                         style={{
@@ -1783,7 +1849,7 @@ function App() {
 
                   <div style={{ display: "flex", gap: "1rem" }}>
                     <a
-                      href="https://linkedin.com/in/pradap-m-61282a2a8"
+                      href="https://linkedin.com/in/pradap-m-61628a2a8"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-secondary"
